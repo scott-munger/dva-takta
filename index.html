@@ -12,10 +12,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="stylesheet" href="styles.css?v=24">
   <script src="script.js?v=18" defer></script>
 </head>
 <body>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" />
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6" />
+    </symbol>
+  </svg>
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="Два Такта — на главную">
       <strong>ДВА ТАКТА</strong>
@@ -28,7 +36,7 @@
       <a href="#first-lesson">Первый урок</a>
       <a href="#mentors">Наставники</a>
       <a href="#prices">Стоимость</a>
-      <a class="nav-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Пробное · 1 000 ₽ <span aria-hidden="true">↗</span></a>
+      <a class="nav-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Пробное · 1 000 ₽ <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
     </nav>
   </header>
 
@@ -44,7 +52,7 @@
             <span>60 минут · 1 000 ₽</span>
           </div>
           <a class="hero-booking-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">
-            <span>Записаться в VK</span><b aria-hidden="true">↗</b>
+            <span>Записаться в VK</span><b aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></b>
           </a>
           <p>Без опыта и обязательств — продолжать решишь после урока.</p>
         </div>
@@ -89,8 +97,8 @@
         </div>
         <p class="hero-carousel-status" data-carousel-status aria-live="off">01 <span>/</span> 04</p>
         <div class="hero-carousel-arrows">
-          <button type="button" data-carousel-prev aria-label="Предыдущая фотография">←</button>
-          <button type="button" data-carousel-next aria-label="Следующая фотография">→</button>
+          <button type="button" data-carousel-prev aria-label="Предыдущая фотография"><svg class="icon icon-prev" aria-hidden="true"><use href="#icon-arrow-right" /></svg></button>
+          <button type="button" data-carousel-next aria-label="Следующая фотография"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right" /></svg></button>
         </div>
       </div>
     </section>
@@ -205,7 +213,7 @@
           </button>
           <a class="story-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">
             <span>Готов попробовать?</span>
-            <strong>Записаться <b aria-hidden="true">↗</b></strong>
+            <strong>Записаться <b aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></b></strong>
           </a>
         </div>
       </div>
@@ -222,19 +230,19 @@
           <span class="price-number">01</span>
           <div><h3>Пробное занятие</h3><p>Первое знакомство с барабанами</p></div>
           <strong>1 000 <small>₽</small></strong>
-          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на пробное занятие">↗</a>
+          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на пробное занятие"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
         </article>
         <article class="price-row">
           <span class="price-number">02</span>
           <div><h3>Разовое занятие</h3><p>Индивидуальная практика</p></div>
           <strong>2 500 <small>₽</small></strong>
-          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на разовое занятие">↗</a>
+          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на разовое занятие"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
         </article>
         <article class="price-row">
           <span class="price-number">03</span>
           <div><h3>4 занятия</h3><p>Продолжение регулярной практики</p></div>
           <strong>7 000 <small>₽</small></strong>
-          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на четыре занятия">↗</a>
+          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на четыре занятия"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
         </article>
       </div>
     </section>
@@ -258,16 +266,16 @@
       <h2 id="cta-title">Любимый трек<br><em>ждёт тебя за барабанами.</em></h2>
       <div class="final-cta-bottom">
         <p>Выбери свой первый трек.<br>Остальному поможем научиться.</p>
-        <a class="button button-dark vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Записаться ВКонтакте <span aria-hidden="true">↗</span></a>
+        <a class="button button-dark vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Записаться ВКонтакте <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div><strong>ДВА ТАКТА</strong><p>Индивидуальные уроки игры на барабанах.</p></div>
-    <a class="footer-vk vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">ВКонтакте ↗</a>
+    <a class="footer-vk vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">ВКонтакте <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
     <span>© <span id="year"></span> ДВА ТАКТА</span>
   </footer>
-  <a class="mobile-sticky vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Первое занятие · 1 000 ₽ <span>↗</span></a>
+  <a class="mobile-sticky vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Первое занятие · 1 000 ₽ <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
 </body>
 </html>
