@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=24">
+  <link rel="stylesheet" href="styles.css?v=25">
   <script src="script.js?v=18" defer></script>
 </head>
 <body>
@@ -22,6 +22,9 @@
     </symbol>
     <symbol id="icon-arrow-right" viewBox="0 0 24 24">
       <path d="M4 12h15m-6-6 6 6-6 6" />
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <path d="m8 5 12 7-12 7z" />
     </symbol>
   </svg>
   <header class="site-header" id="top">
@@ -194,7 +197,7 @@
             <div class="story-cover">
               <span class="story-label" data-story-label>1 / 3 · Атмосфера</span>
               <p data-story-title>Сначала просто познакомиться</p>
-              <button type="button" data-story-play aria-label="Посмотреть историю">Посмотреть историю <span>▶</span></button>
+              <button type="button" data-story-play aria-label="Посмотреть историю">Посмотреть историю <span aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-play" /></svg></span></button>
             </div>
           </div>
         </div>
