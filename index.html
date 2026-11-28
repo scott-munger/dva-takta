@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Сыграй ритм любимого трека за 60 минут. Индивидуальное занятие без опыта. Первое занятие — 1 000 ₽.">
+  <meta property="og:title" content="Два Такта — твоя первая игра на барабанах">
+  <meta property="og:description" content="Ритм любимого трека за 60 минут. Первое занятие — 1 000 ₽.">
+  <meta property="og:type" content="website">
+  <title>Два Такта — сыграй любимый ритм за 60 минут</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=23">
+  <script src="script.js?v=18" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Два Такта — на главную">
+      <strong>ДВА ТАКТА</strong>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a href="#about">О студии</a>
+      <a href="#first-lesson">Первый урок</a>
+      <a href="#mentors">Наставники</a>
+      <a href="#prices">Стоимость</a>
+      <a class="nav-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Пробное · 1 000 ₽ <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title" data-carousel>
+      <div class="hero-copy">
+        <p class="eyebrow">ТВОЙ ПЕРВЫЙ РИТМ <span>•</span> С НУЛЯ</p>
+        <h1 id="hero-title">Сыграй свой<br><em>первый трек</em><br>за 60 минут.</h1>
+        <p class="hero-text">Не слушай о ритме — попробуй его: придёшь с треком, уйдёшь после первой игры на барабанах.</p>
+        <div class="hero-booking">
+          <div class="hero-booking-details">
+            <strong>Первое занятие</strong>
+            <span>60 минут · 1 000 ₽</span>
+          </div>
+          <a class="hero-booking-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">
+            <span>Записаться в VK</span><b aria-hidden="true">↗</b>
+          </a>
+          <p>Без опыта и обязательств — продолжать решишь после урока.</p>
+        </div>
+        <p class="hero-includes">Индивидуально <span>·</span> всё оборудование есть</p>
+      </div>
+      <figure class="hero-photo" data-carousel-viewport tabindex="0" aria-label="Фотографии игры на барабанах">
+        <div class="hero-track" data-carousel-track>
+          <div class="hero-slide" data-carousel-slide aria-label="Фото 1 из 4" aria-hidden="false">
+            <picture>
+              <source srcset="assets/images/hero-small.webp" media="(max-width: 768px)" type="image/webp">
+              <img src="assets/images/hero.webp" alt="Взрослый барабанщик играет на акустической установке" width="1800" height="1200" fetchpriority="high">
+            </picture>
+          </div>
+          <div class="hero-slide" data-carousel-slide aria-label="Фото 2 из 4" aria-hidden="true" inert>
+            <picture>
+              <source srcset="assets/images/drum-playing-small.webp" media="(max-width: 768px)" type="image/webp">
+              <img src="assets/images/drum-playing.webp" alt="Музыкант играет на барабанах в репетиционном пространстве" width="1400" height="933" loading="lazy">
+            </picture>
+          </div>
+          <div class="hero-slide" data-carousel-slide aria-label="Фото 3 из 4" aria-hidden="true" inert>
+            <picture>
+              <source srcset="assets/images/hands-small.webp" media="(max-width: 768px)" type="image/webp">
+              <img src="assets/images/hands.webp" alt="Крупный план рук с барабанными палочками" width="1800" height="1200" loading="lazy">
+            </picture>
+          </div>
+          <div class="hero-slide" data-carousel-slide aria-label="Фото 4 из 4" aria-hidden="true" inert>
+            <picture>
+              <source srcset="assets/images/close-small.webp" media="(max-width: 768px)" type="image/webp">
+              <img src="assets/images/close.webp" alt="Барабанная установка с тарелками и малым барабаном" width="1800" height="2700" loading="lazy">
+            </picture>
+          </div>
+        </div>
+        <span class="hero-photo-badge">Первый урок <i>·</i> 60 минут</span>
+        <figcaption>Лицензированные стоковые фотографии · иллюстрация</figcaption>
+      </figure>
+      <div class="hero-carousel-controls">
+        <div class="hero-carousel-progress" role="group" aria-label="Выбрать фотографию">
+          <button type="button" data-carousel-to="0" aria-label="Фото 1: барабанщик за установкой" aria-pressed="true"><span></span></button>
+          <button type="button" data-carousel-to="1" aria-label="Фото 2: игра на барабанах" aria-pressed="false"><span></span></button>
+          <button type="button" data-carousel-to="2" aria-label="Фото 3: руки с палочками" aria-pressed="false"><span></span></button>
+          <button type="button" data-carousel-to="3" aria-label="Фото 4: детали барабанной установки" aria-pressed="false"><span></span></button>
+        </div>
+        <p class="hero-carousel-status" data-carousel-status aria-live="off">01 <span>/</span> 04</p>
+        <div class="hero-carousel-arrows">
+          <button type="button" data-carousel-prev aria-label="Предыдущая фотография">←</button>
+          <button type="button" data-carousel-next aria-label="Следующая фотография">→</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="outcome-strip" aria-label="Результат первого занятия">
+      <p><strong>1 час</strong><span>лично с наставником</span></p>
+      <p><strong>Ваш трек</strong><span>выбираете сами</span></p>
+      <p><strong>Видео результата</strong><span>чтобы сохранить момент</span></p>
+    </aside>
+
+    <section class="product-section" id="first-lesson" aria-labelledby="product-title">
+      <header class="product-heading">
+        <div class="product-title-block">
+          <p class="product-overline">ПЕРВЫЙ УРОК · 60 МИНУТ</p>
+          <h2 id="product-title">Не теория.<br><em>Твой первый звук.</em></h2>
+        </div>
+        <p>За 60 минут от «я никогда не держал палочки» до игры вместе с треком. Всё оборудование готово.</p>
+      </header>
+      <div class="lesson-gallery" aria-label="Четыре момента первого занятия">
+        <figure class="lesson-shot lesson-shot-main">
+          <img src="assets/images/hero.webp" alt="Взрослый барабанщик знакомится с барабанной установкой" width="1800" height="1200" loading="lazy">
+          <figcaption><span>01 / СТАРТ</span><strong>Просто садишься<br>и пробуешь</strong></figcaption>
+        </figure>
+        <figure class="lesson-shot lesson-shot-hands">
+          <img src="assets/images/hands.webp" alt="Руки с барабанными палочками над установкой" width="1800" height="1200" loading="lazy">
+          <figcaption><span>02 / ПЕРВЫЙ РИТМ</span><strong>Поймаешь<br>свой темп</strong></figcaption>
+        </figure>
+        <figure class="lesson-shot lesson-shot-play">
+          <img src="assets/images/drum-playing.webp" alt="Музыкант играет на барабанах в студии" width="1400" height="933" loading="lazy">
+          <figcaption><span>03 / С НАСТАВНИКОМ</span><strong>Подскажем<br>в нужный момент</strong></figcaption>
+        </figure>
+        <figure class="lesson-shot lesson-shot-result">
+          <img src="assets/images/close.webp" alt="Крупный план барабанной установки" width="1800" height="2700" loading="lazy">
+          <figcaption><span>04 / РЕЗУЛЬТАТ</span><strong>Сыграешь<br>под свой трек</strong></figcaption>
+        </figure>
+        <p class="carousel-disclaimer">Лицензированные стоковые фото показывают атмосферу и не изображают реальные занятия студии.</p>
+      </div>
+    </section>
+
+    <section class="difference" id="about" aria-labelledby="difference-title">
+      <div class="difference-heading">
+        <h2 id="difference-title">Без оценок.<br>Без зубрёжки.<br><em>Есть первый ритм.</em></h2>
+        <p>Это не курс для детей и не марафон упражнений. Выберите трек, сядьте за установку и попробуйте сыграть прямо сейчас.</p>
+      </div>
+      <div class="difference-points">
+        <article>
+          <span>01</span>
+          <h3>Индивидуально</h3>
+          <p>Всё занятие наставник рядом и помогает тебе двигаться в своём темпе.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Играешь с первого раза</h3>
+          <p>Знакомишься с установкой и пробуешь ритм на практике — без долгой теории.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Два взгляда на музыку</h3>
+          <p>Профессиональный барабанщик и музыкант-инженер дополняют друг друга.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mentors" id="mentors" aria-labelledby="mentors-title">
+      <header class="mentors-heading">
+        <h2 id="mentors-title">Два наставника.<br><em>Два подхода.</em></h2>
+        <p>Музыку можно почувствовать — и понять. На занятии соединяются оба взгляда.</p>
+      </header>
+      <div class="mentor-list">
+        <article class="mentor">
+          <span class="mentor-index">01</span>
+          <div class="mentor-copy"><p class="mentor-role">Профессиональный барабанщик</p><h3>Слышать музыку<br>и играть её.</h3></div>
+          <p class="mentor-detail">Более 15 лет опыта и академическая музыкальная подготовка. Помогает освоить технику и чувствовать ритм за установкой.</p>
+        </article>
+        <article class="mentor">
+          <span class="mentor-index">02</span>
+          <div class="mentor-copy"><p class="mentor-role">Инженер и музыкант</p><h3>Понять ритм,<br>а не зубрить.</h3></div>
+          <p class="mentor-detail">Объясняет, как устроен ритм, шаг за шагом и понятным языком. Можно задать вопрос и разобраться в логике музыки.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-section" id="videos" aria-labelledby="video-title">
+      <header class="video-heading">
+        <p class="video-overline">КАК ПРОХОДИТ ЗАНЯТИЕ</p>
+        <h2 id="video-title">Смотри. Пробуй. Сыграй.</h2>
+      </header>
+      <div class="story-player" data-story-player>
+        <div class="story-main">
+          <div class="story-frame" data-story-frame>
+            <video controls playsinline preload="none" aria-label="Видео из барабанной студии"></video>
+            <img src="assets/images/hero.webp" alt="Иллюстрация занятия в барабанной студии" loading="lazy">
+            <div class="story-cover">
+              <span class="story-label" data-story-label>1 / 3 · Атмосфера</span>
+              <p data-story-title>Сначала просто познакомиться</p>
+              <button type="button" data-story-play aria-label="Посмотреть историю">Посмотреть историю <span>▶</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="story-menu" role="list" aria-label="Истории студии">
+          <button class="story-item is-active" type="button" role="listitem" data-story-index="0" data-video="" data-title="Сначала просто познакомиться" data-label="1 / 3 · Атмосфера" aria-pressed="true">
+            <img src="assets/images/hero.webp" alt="" loading="lazy">
+            <span><small>01</small><strong>Первые минуты</strong><em>Почувствуешь установку и правила без спешки</em></span>
+          </button>
+          <button class="story-item" type="button" role="listitem" data-story-index="1" data-video="" data-title="Наставник рядом на каждом шаге" data-label="2 / 3 · Практика" aria-pressed="false">
+            <img src="assets/images/hands.webp" alt="" loading="lazy">
+            <span><small>02</small><strong>Первый ритм</strong><em>Разберём его по частям и сразу попробуем</em></span>
+          </button>
+          <button class="story-item" type="button" role="listitem" data-story-index="2" data-video="" data-title="Твой трек начинает звучать" data-label="3 / 3 · Результат" aria-pressed="false">
+            <img src="assets/images/drum-playing.webp" alt="" loading="lazy">
+            <span><small>03</small><strong>Игра под музыку</strong><em>Сыграешь фрагмент и заберёшь видео</em></span>
+          </button>
+          <a class="story-cta vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">
+            <span>Готов попробовать?</span>
+            <strong>Записаться <b aria-hidden="true">↗</b></strong>
+          </a>
+        </div>
+      </div>
+      <p class="video-note">Скоро здесь будут реальные записи занятий. Пока демонстрационные кадры иллюстрируют формат.</p>
+    </section>
+
+    <section class="pricing" id="prices" aria-labelledby="pricing-title">
+      <header class="pricing-heading">
+        <h2 id="pricing-title">Начни с одного <em>занятия.</em></h2>
+        <p>Попробуй первый урок, а продолжать ли — решишь после.</p>
+      </header>
+      <div class="price-list">
+        <article class="price-row trial">
+          <span class="price-number">01</span>
+          <div><h3>Пробное занятие</h3><p>Первое знакомство с барабанами</p></div>
+          <strong>1 000 <small>₽</small></strong>
+          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на пробное занятие">↗</a>
+        </article>
+        <article class="price-row">
+          <span class="price-number">02</span>
+          <div><h3>Разовое занятие</h3><p>Индивидуальная практика</p></div>
+          <strong>2 500 <small>₽</small></strong>
+          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на разовое занятие">↗</a>
+        </article>
+        <article class="price-row">
+          <span class="price-number">03</span>
+          <div><h3>4 занятия</h3><p>Продолжение регулярной практики</p></div>
+          <strong>7 000 <small>₽</small></strong>
+          <a class="price-link vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener" aria-label="Записаться на четыре занятия">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="faq-layout">
+        <h2 id="faq-title">Перед первым <em>занятием.</em></h2>
+        <div class="faq-list">
+          <details><summary>Можно ли прийти без опыта?<span aria-hidden="true">+</span></summary><p>Да. Первое занятие рассчитано на знакомство с барабанами и первые ритмы с нуля.</p></details>
+          <details><summary>Нужно ли знать ноты?<span aria-hidden="true">+</span></summary><p>Нет, музыкальная подготовка и знание нот не нужны.</p></details>
+          <details><summary>Нужно ли покупать палочки?<span aria-hidden="true">+</span></summary><p>Нет. Палочки и барабанная установка есть в студии.</p></details>
+          <details><summary>Что я буду играть на первом занятии?<span aria-hidden="true">+</span></summary><p>Выберешь знакомый трек, разберёшь первые ритмы и попробуешь сыграть их под метроном и музыку.</p></details>
+          <details><summary>Сколько длится занятие?<span aria-hidden="true">+</span></summary><p>Первое занятие длится 60 минут.</p></details>
+          <details><summary>Как записаться?<span aria-hidden="true">+</span></summary><p>Напиши нам ВКонтакте — обсудим удобное время и детали первого занятия.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="cta-title">
+      <p class="cta-kicker">ТВОЙ ПЕРВЫЙ ТРЕК</p>
+      <h2 id="cta-title">Любимый трек<br><em>ждёт тебя за барабанами.</em></h2>
+      <div class="final-cta-bottom">
+        <p>Выбери свой первый трек.<br>Остальному поможем научиться.</p>
+        <a class="button button-dark vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Записаться ВКонтакте <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><strong>ДВА ТАКТА</strong><p>Индивидуальные уроки игры на барабанах.</p></div>
+    <a class="footer-vk vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">ВКонтакте ↗</a>
+    <span>© <span id="year"></span> ДВА ТАКТА</span>
+  </footer>
+  <a class="mobile-sticky vk-link" href="https://vk.ru/sasha_egorov" target="_blank" rel="noopener">Первое занятие · 1 000 ₽ <span>↗</span></a>
+</body>
+</html>
